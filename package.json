@@ -1,0 +1,26 @@
+
+{
+  "name": "pinkova-agency",
+  "version": "1.0.0",
+  "description": "Pinkova Agency - Digital Marketing Services",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "pinkova",
+    "digital marketing",
+    "agency"
+  ],
+  "author": "Pinkova Agency",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "nodemailer": "^10.6.1"
+  }
+}

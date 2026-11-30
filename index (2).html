@@ -1,0 +1,2113 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pinkova Agency — Digital marketing agency Indonesia. Jasa pembuatan website profesional, SEO, social media marketing, branding, dan digital advertising.">
+<meta name="keywords" content="digital marketing agency Indonesia, jasa pembuatan website, jasa website profesional, jasa desain website, jasa landing page, jasa website SEO">
+<title>Pinkova Agency | Make Your Brand Bloom Online</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #ff1688;
+  --pink-dark: #d90068;
+  --pink-light: #fff0f7;
+  --gold: #ffc928;
+  --gold-dark: #d89c00;
+  --wine: #58052f;
+  --ink: #321326;
+  --muted: #806879;
+  --white: #ffffff;
+  --shadow: 0 18px 55px rgba(160, 0, 75, .12);
+  --radius: 25px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  background: #fffafd;
+  overflow-x: hidden;
+}
+
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+.container {
+  width: min(1160px, calc(100% - 42px));
+  margin: auto;
+}
+
+.section { padding: 100px 0; }
+
+.section-heading {
+  max-width: 680px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 50px;
+  background: #ffe2ef;
+  color: var(--pink-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  margin: 17px 0 13px;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 53px);
+  line-height: 1.13;
+}
+
+.section-heading h2 span { color: var(--pink); }
+
+.section-heading p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 50px;
+  padding: 14px 23px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.btn:hover { transform: translateY(-4px); }
+
+.btn-primary {
+  color: white;
+  background: linear-gradient(110deg, #ff1688, #e60069);
+  box-shadow: 0 10px 25px rgba(255, 22, 136, .25);
+}
+
+.btn-gold {
+  color: #4b2700;
+  background: linear-gradient(110deg, #ffe27a, #ffc21b);
+  box-shadow: 0 10px 25px rgba(255, 190, 0, .2);
+}
+
+.btn-outline {
+  color: var(--pink-dark);
+  background: white;
+  border: 1px solid #ffc3dc;
+}
+
+.highlight { color: var(--pink); }
+
+/* NAVIGATION */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 250, 253, .91);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255, 22, 136, .08);
+}
+
+.navbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--wine);
+  white-space: nowrap;
+}
+
+.logo-mark {
+  width: 39px;
+  height: 39px;
+  border-radius: 50% 50% 50% 10px;
+  display: grid;
+  place-items: center;
+  color: var(--wine);
+  background: linear-gradient(135deg, #ff8cbd, var(--gold));
+  transform: rotate(-12deg);
+  font-size: 22px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 700;
+  color: #75566a;
+  transition: .2s;
+}
+
+.nav-links a:hover { color: var(--pink); }
+
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+
+.menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 12px;
+  color: var(--pink-dark);
+  background: #ffe5f1;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 660px;
+  padding: 75px 0 85px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 83% 20%, rgba(255, 204, 50, .28), transparent 24%),
+    radial-gradient(circle at 12% 80%, rgba(255, 22, 136, .12), transparent 28%),
+    linear-gradient(120deg, #fff8fc, #fff0f7 55%, #fff9e9);
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero-copy { max-width: 600px; }
+
+.hero h1 {
+  margin: 23px 0 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(43px, 6vw, 72px);
+  line-height: 1.04;
+  letter-spacing: -2px;
+  color: var(--wine);
+}
+
+.hero h1 span {
+  color: var(--pink);
+  font-style: italic;
+}
+
+.hero-copy > p {
+  max-width: 490px;
+  color: #806879;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.hero-trust {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 37px;
+}
+
+.avatar-stack { display: flex; }
+
+.avatar-stack span {
+  width: 34px;
+  height: 34px;
+  margin-left: -8px;
+  border: 3px solid white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ffd4e7;
+  font-size: 14px;
+}
+
+.avatar-stack span:first-child { margin-left: 0; }
+
+.hero-trust p {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.hero-trust strong { color: var(--wine); }
+
+.hero-visual {
+  position: relative;
+  min-height: 470px;
+}
+
+.hero-photo {
+  position: absolute;
+  top: 20px;
+  right: 15px;
+  width: 84%;
+  height: 430px;
+  border-radius: 48% 48% 25px 25px;
+  overflow: hidden;
+  border: 9px solid rgba(255,255,255,.85);
+  box-shadow: 0 25px 70px rgba(129, 0, 64, .18);
+  transform: rotate(2deg);
+}
+
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(75, 0, 40, .2), transparent 45%);
+}
+
+.floating-note {
+  position: absolute;
+  z-index: 3;
+  padding: 16px 19px;
+  border: 1px solid rgba(255,255,255,.8);
+  border-radius: 18px;
+  background: rgba(255,255,255,.88);
+  backdrop-filter: blur(14px);
+  box-shadow: var(--shadow);
+}
+
+.note-one { left: -5px; bottom: 55px; }
+.note-two { right: -5px; top: 10px; }
+
+.floating-note strong {
+  display: block;
+  color: var(--pink-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+}
+
+.floating-note small { color: var(--muted); font-size: 10px; }
+
+.flower {
+  position: absolute;
+  z-index: 1;
+  color: var(--pink);
+  opacity: .55;
+  pointer-events: none;
+  animation: flowerFloat 7s ease-in-out infinite;
+}
+
+.flower.f1 { top: 8%; left: 5%; font-size: 70px; }
+.flower.f2 { bottom: 8%; right: 4%; font-size: 85px; animation-delay: 2s; }
+.flower.f3 { top: 45%; left: 48%; font-size: 35px; animation-delay: 1s; }
+
+@keyframes flowerFloat {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-22px) rotate(22deg); }
+}
+
+.petal {
+  position: fixed;
+  top: -30px;
+  z-index: 120;
+  width: 13px;
+  height: 19px;
+  border-radius: 80% 10% 80% 10%;
+  background: linear-gradient(135deg, #ff8cbd, #ffc4dc);
+  opacity: .7;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to { transform: translate3d(100px, 110vh, 0) rotate(650deg); opacity: 0; }
+}
+
+/* BRAND STRIP */
+.brand-strip {
+  padding: 23px 0;
+  background: var(--wine);
+  color: white;
+  overflow: hidden;
+}
+
+.brand-strip-inner {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand-strip span { color: var(--gold); }
+
+/* SERVICES */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: white;
+  box-shadow: 0 8px 35px rgba(100, 0, 50, .07);
+  border: 1px solid #ffe2ef;
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 20px 45px rgba(255, 22, 136, .14);
+}
+
+.service-image {
+  height: 190px;
+  overflow: hidden;
+  position: relative;
+}
+
+.service-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .6s;
+}
+
+.service-card:hover .service-image img { transform: scale(1.08); }
+
+.service-icon {
+  position: absolute;
+  right: 17px;
+  bottom: -21px;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  color: var(--wine);
+  background: var(--gold);
+  border: 4px solid white;
+  font-size: 20px;
+}
+
+.service-content { padding: 27px 23px 24px; }
+
+.service-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  margin-bottom: 9px;
+}
+
+.service-content p {
+  min-height: 65px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.service-link {
+  display: inline-block;
+  margin-top: 17px;
+  color: var(--pink-dark);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* ABOUT */
+.about-section {
+  background: linear-gradient(120deg, #fff0f7, #fff9eb);
+  overflow: hidden;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.about-visual {
+  position: relative;
+  min-height: 470px;
+}
+
+.about-main-img {
+  width: 82%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 170px 170px 25px 25px;
+  box-shadow: var(--shadow);
+}
+
+.about-small-img {
+  position: absolute;
+  width: 43%;
+  height: 190px;
+  object-fit: cover;
+  right: 0;
+  bottom: 0;
+  border: 8px solid #fff5fa;
+  border-radius: 25px;
+  box-shadow: var(--shadow);
+}
+
+.about-stamp {
+  position: absolute;
+  left: -20px;
+  bottom: 35px;
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: var(--gold);
+  color: var(--wine);
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 800;
+  transform: rotate(-12deg);
+  box-shadow: 0 10px 30px rgba(180, 120, 0, .2);
+}
+
+.about-copy h2 {
+  margin: 18px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 51px);
+  line-height: 1.15;
+}
+
+.about-copy > p {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.about-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.about-point {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.check-icon {
+  flex-shrink: 0;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ffe0ed;
+  color: var(--pink-dark);
+  font-size: 13px;
+}
+
+.about-point strong { font-size: 12px; display: block; }
+.about-point small { color: var(--muted); font-size: 10px; }
+
+/* PROCESS */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.process-card {
+  padding: 25px 20px;
+  border-radius: 20px;
+  background: white;
+  border: 1px solid #ffe2ef;
+  box-shadow: 0 10px 30px rgba(100, 0, 50, .05);
+}
+
+.process-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 37px;
+  color: var(--pink);
+  opacity: .8;
+}
+
+.process-card h3 { font-size: 15px; margin: 12px 0 8px; }
+.process-card p { color: var(--muted); font-size: 11px; line-height: 1.8; }
+
+/* PORTFOLIO */
+.portfolio-section {
+  background: var(--wine);
+  color: white;
+}
+
+.portfolio-section .section-heading p { color: #e6bdcf; }
+.portfolio-section .section-heading h2 { color: white; }
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr .8fr;
+  grid-template-rows: 220px 220px;
+  gap: 17px;
+}
+
+.portfolio-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #8c2356;
+}
+
+.portfolio-item:first-child { grid-row: span 2; }
+
+.portfolio-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .6s;
+}
+
+.portfolio-item:hover img { transform: scale(1.08); }
+
+.portfolio-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 22px;
+  background: linear-gradient(0deg, rgba(40,0,23,.8), transparent 75%);
+}
+
+.portfolio-overlay small {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.portfolio-overlay h3 {
+  margin-top: 5px;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+}
+
+/* PRICING */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.price-card {
+  position: relative;
+  padding: 32px 27px;
+  border-radius: 25px;
+  background: white;
+  border: 1px solid #ffd6e8;
+  box-shadow: var(--shadow);
+  transition: .3s;
+}
+
+.price-card:hover { transform: translateY(-7px); }
+
+.price-card.featured {
+  color: white;
+  background: linear-gradient(145deg, #ff1688, #a90054);
+  border: 2px solid var(--gold);
+  transform: scale(1.035);
+}
+
+.popular-label {
+  position: absolute;
+  top: -14px;
+  right: 22px;
+  padding: 8px 14px;
+  border-radius: 50px;
+  color: #4c2b00;
+  background: var(--gold);
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.price-card .plan-tag {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+  color: var(--pink);
+}
+
+.price-card.featured .plan-tag { color: var(--gold); }
+
+.price-card h3 {
+  margin: 13px 0 8px;
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+}
+
+.price-card > p {
+  min-height: 45px;
+  font-size: 11px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.price-card.featured > p { color: #ffe1ee; }
+
+.price {
+  margin: 22px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--wine);
+}
+
+.price-card.featured .price { color: var(--gold); }
+.price small { font: 11px 'DM Sans'; }
+
+.price-list {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+  margin: 22px 0 28px;
+}
+
+.price-list li {
+  display: flex;
+  gap: 9px;
+  font-size: 11px;
+  color: #735d6a;
+}
+
+.price-card.featured .price-list li { color: #fff0f6; }
+.price-list li::before { content: "✦"; color: var(--pink); }
+.price-card.featured .price-list li::before { color: var(--gold); }
+
+.price-card .btn { width: 100%; }
+
+/* TESTIMONIAL */
+.testimonial-wrap {
+  max-width: 800px;
+  margin: auto;
+  padding: 42px;
+  border-radius: 30px;
+  text-align: center;
+  background: linear-gradient(130deg, #fff0f7, #fff9e9);
+  border: 1px solid #ffe1ed;
+}
+
+.stars { color: #e6a900; letter-spacing: 4px; font-size: 18px; }
+
+.testimonial-wrap blockquote {
+  margin: 20px auto;
+  max-width: 620px;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(20px, 3vw, 28px);
+  line-height: 1.5;
+}
+
+.testimonial-wrap p { color: var(--muted); font-size: 12px; }
+
+/* FAQ */
+.faq-list { max-width: 800px; margin: auto; display: grid; gap: 12px; }
+
+.faq-item {
+  padding: 20px 23px;
+  border: 1px solid #ffe0ed;
+  border-radius: 17px;
+  background: white;
+}
+
+.faq-question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border: 0;
+  background: transparent;
+  color: var(--wine);
+  font-weight: 800;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-answer {
+  display: none;
+  padding-top: 13px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.faq-item.active .faq-answer { display: block; }
+.faq-item.active .faq-plus { transform: rotate(45deg); }
+.faq-plus { color: var(--pink); font-size: 23px; transition: .2s; }
+
+/* CONTACT */
+.contact-section {
+  background: linear-gradient(120deg, #fff0f7, #fff8e7);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.contact-copy h2 {
+  margin: 17px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 43px;
+  line-height: 1.15;
+}
+
+.contact-copy p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 23px;
+}
+
+.contact-detail span {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: white;
+  color: var(--pink);
+  font-size: 18px;
+}
+
+.contact-detail strong { display: block; font-size: 12px; }
+.contact-detail small { color: var(--muted); font-size: 11px; }
+
+.contact-form {
+  padding: 30px;
+  border-radius: 25px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-field { margin-bottom: 15px; }
+.form-field.full { grid-column: 1 / -1; }
+
+.form-field label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #f2dce7;
+  border-radius: 12px;
+  outline: none;
+  color: var(--ink);
+  background: #fffafd;
+  font-size: 12px;
+  transition: .2s;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: var(--pink);
+  box-shadow: 0 0 0 3px rgba(255,22,136,.08);
+}
+
+.form-field textarea { min-height: 100px; resize: vertical; }
+
+.contact-form .btn { width: 100%; }
+
+/* FOOTER */
+footer {
+  padding: 55px 0 22px;
+  color: white;
+  background: #38001f;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 35px;
+  padding-bottom: 35px;
+}
+
+.footer-brand .logo { color: white; }
+.footer-brand p {
+  max-width: 260px;
+  margin-top: 15px;
+  color: #d9b9ca;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.footer-col h4 { margin-bottom: 17px; color: var(--gold); font-size: 12px; }
+.footer-col a {
+  display: block;
+  margin: 11px 0;
+  color: #e3c8d5;
+  font-size: 11px;
+}
+.footer-col a:hover { color: var(--gold); }
+
+.footer-bottom {
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,.13);
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #c9a9ba;
+  font-size: 10px;
+}
+
+/* CHECKOUT MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(37, 0, 21, .68);
+  backdrop-filter: blur(8px);
+}
+
+.modal.show { display: flex; }
+
+.modal-box {
+  position: relative;
+  width: min(620px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+  border-radius: 25px;
+  background: white;
+  box-shadow: 0 25px 90px rgba(0,0,0,.2);
+  animation: modalIn .3s ease;
+}
+
+@keyframes modalIn {
+  from { opacity: 0; transform: translateY(20px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.modal-close {
+  position: absolute;
+  top: 17px;
+  right: 17px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #ffe7f1;
+  color: var(--pink-dark);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.modal-box h2 {
+  padding-right: 30px;
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+}
+
+.modal-intro {
+  margin: 8px 0 23px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.checkout-total {
+  margin: 18px 0;
+  padding: 17px;
+  border-radius: 15px;
+  background: #fff0f7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.checkout-total span { color: var(--muted); font-size: 11px; }
+.checkout-total strong { color: var(--pink-dark); font-size: 20px; }
+
+.payment-title {
+  margin: 19px 0 10px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.payment-option {
+  min-height: 65px;
+  padding: 9px 5px;
+  border: 1px solid #f1dce6;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.payment-option span { display: block; margin-bottom: 5px; font-size: 18px; }
+.payment-option.selected {
+  border: 2px solid var(--pink);
+  background: #fff0f7;
+  color: var(--pink-dark);
+}
+
+.qris-demo {
+  display: none;
+  margin: 16px auto;
+  padding: 17px;
+  max-width: 230px;
+  border: 1px dashed #e7a3c1;
+  border-radius: 15px;
+  text-align: center;
+  background: #fffafd;
+}
+
+.qris-demo.show { display: block; }
+
+.qr-pattern {
+  width: 135px;
+  height: 135px;
+  margin: 12px auto;
+  border: 8px solid white;
+  outline: 1px solid #ddd;
+  background:
+    repeating-conic-gradient(#222 0% 25%, white 0% 50%) 0 0 / 14px 14px;
+  position: relative;
+}
+
+.qr-pattern::after {
+  content: "DEMO";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--pink-dark);
+  font-size: 22px;
+  font-weight: 900;
+  background: rgba(255,255,255,.75);
+}
+
+.qris-demo strong { color: var(--pink-dark); font-size: 12px; }
+.qris-demo small { display: block; margin-top: 6px; color: var(--muted); font-size: 9px; line-height: 1.6; }
+
+.demo-warning {
+  margin: 13px 0;
+  padding: 12px;
+  border-radius: 11px;
+  color: #795400;
+  background: #fff7dc;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.success-panel {
+  display: none;
+  padding: 25px 10px;
+  text-align: center;
+}
+
+.success-panel.show { display: block; }
+.success-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--pink);
+  font-size: 30px;
+}
+
+.success-panel h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+}
+
+.success-panel p {
+  margin: 12px 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.order-code {
+  display: inline-block;
+  margin: 8px 0 20px;
+  padding: 11px 17px;
+  border-radius: 10px;
+  background: #fff0f7;
+  color: var(--pink-dark);
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+/* FLOATING WHATSAPP STYLE CONTACT */
+.floating-contact {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 90;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--pink);
+  font-size: 23px;
+  box-shadow: 0 10px 25px rgba(255,22,136,.35);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.floating-contact:hover { transform: scale(1.08); }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 11px; }
+  .hero-grid { gap: 20px; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .process-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 700px) {
+  .container { width: min(100% - 30px, 540px); }
+  .section { padding: 72px 0; }
+  .navbar { min-height: 68px; }
+  .logo { font-size: 22px; }
+  .nav-actions > .btn { display: none; }
+  .menu-toggle { display: block; }
+
+  .nav-links {
+    position: absolute;
+    top: 68px;
+    left: 15px;
+    right: 15px;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px;
+    border: 1px solid #ffe0ed;
+    border-radius: 17px;
+    background: white;
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.open { display: flex; }
+  .nav-links a { display: block; padding: 13px; font-size: 13px; }
+
+  .hero { padding: 60px 0 45px; min-height: auto; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: clamp(43px, 12vw, 61px); }
+  .hero-copy > p { font-size: 13px; }
+  .hero-visual { min-height: 390px; margin-top: 15px; }
+  .hero-photo { right: 6%; width: 82%; height: 350px; }
+  .note-one { left: 0; bottom: 30px; }
+  .note-two { right: 0; top: 0; }
+  .brand-strip-inner { gap: 15px; font-size: 9px; }
+
+  .services-grid { grid-template-columns: 1fr; }
+  .service-image { height: 220px; }
+
+  .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 35px; }
+  .about-visual { min-height: 370px; }
+  .about-main-img { height: 350px; }
+  .about-small-img { height: 150px; }
+  .about-copy h2, .contact-copy h2 { font-size: 38px; }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 230px 180px 180px;
+  }
+  .portfolio-item:first-child { grid-column: span 2; grid-row: auto; }
+
+  .pricing-grid { grid-template-columns: 1fr; gap: 25px; }
+  .price-card.featured { transform: none; }
+  .testimonial-wrap { padding: 30px 20px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px; }
+  .footer-bottom { flex-direction: column; }
+}
+
+@media (max-width: 420px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .form-field.full { grid-column: auto; }
+  .contact-form { padding: 20px; }
+  .payment-grid { grid-template-columns: repeat(2, 1fr); }
+  .modal-box { padding: 23px 18px; }
+  .about-points { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar container">
+    <a href="#home" class="logo">
+      <span class="logo-mark">✿</span>
+      Pinkova<span style="color:var(--pink)">.</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="#pricing" class="btn btn-primary">Let's Work Together ↗</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <span class="flower f1">✿</span>
+  <span class="flower f2">✿</span>
+  <span class="flower f3">❀</span>
+
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">✦ Creative Digital Marketing Agency</span>
+      <h1>Make Your Brand <span>Bloom</span> Online.</h1>
+      <p>
+        Kami membantu bisnis berkembang melalui strategi digital marketing,
+        website profesional, branding kreatif, dan konten yang membuat brand
+        lebih dikenal serta diingat pelanggan.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#services" class="btn btn-primary">Explore Our Services ↗</a>
+        <a href="#about" class="btn btn-outline">Discover Pinkova</a>
+      </div>
+
+      <div class="hero-trust">
+        <div class="avatar-stack">
+          <span>🌸</span><span>💗</span><span>✨</span><span>🌷</span>
+        </div>
+        <p><strong>Creative minds, meaningful results.</strong><br>Every brand deserves to bloom.</p>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85" alt="Creative Pinkova digital agency workspace">
+      </div>
+      <div class="floating-note note-one">
+        <strong>✦ Think</strong>
+        <small>Creative strategy</small>
+      </div>
+      <div class="floating-note note-two">
+        <strong>♡ Create</strong>
+        <small>Beautiful experiences</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="brand-strip">
+  <div class="container brand-strip-inner">
+    <div>✦ SOCIAL MEDIA</div>
+    <div><span>✿</span> WEBSITE DEVELOPMENT</div>
+    <div>✦ BRAND STRATEGY</div>
+    <div><span>✿</span> DIGITAL ADVERTISING</div>
+  </div>
+</div>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">What We Do</span>
+      <h2>Digital Solutions, <span>Beautifully Done.</span></h2>
+      <p>Dari membangun identitas brand sampai menjangkau pelanggan baru, kami menyediakan layanan digital yang saling terhubung.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="service-image">
+          <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=800&q=85" alt="Social media marketing">
+          <span class="service-icon">♡</span>
+        </div>
+        <div class="service-content">
+          <h3>Social Media Marketing</h3>
+          <p>Strategi konten, pengelolaan akun, kalender posting, dan pengembangan interaksi untuk membangun komunitas brand.</p>
+          <a class="service-link" href="#contact" data-service="Social Media Marketing">Explore Service ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=85" alt="Content marketing">
+          <span class="service-icon">✎</span>
+        </div>
+        <div class="service-content">
+          <h3>Content Marketing</h3>
+          <p>Konten kreatif dan informatif yang menyampaikan nilai brand, menarik perhatian audiens, dan membangun kepercayaan.</p>
+          <a class="service-link" href="#contact" data-service="Content Marketing">Explore Service ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=85" alt="SEO optimization">
+          <span class="service-icon">⌕</span>
+        </div>
+        <div class="service-content">
+          <h3>SEO Optimization</h3>
+          <p>Optimasi website agar lebih mudah ditemukan melalui Google dengan riset keyword, SEO on-page, dan evaluasi performa.</p>
+          <a class="service-link" href="#contact" data-service="SEO Optimization">Explore Service ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image">
+          <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=800&q=85" alt="Digital advertising campaign">
+          <span class="service-icon">↗</span>
+        </div>
+        <div class="service-content">
+          <h3>Digital Advertising</h3>
+          <p>Perencanaan kampanye Google Ads dan Meta Ads untuk membantu bisnis menjangkau calon pelanggan yang relevan.</p>
+          <a class="service-link" href="#contact" data-service="Digital Advertising">Explore Service ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image">
+          <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=85" alt="Website development">
+          <span class="service-icon">⌘</span>
+        </div>
+        <div class="service-content">
+          <h3>Website Development</h3>
+          <p>Jasa pembuatan website profesional, landing page, dan website bisnis yang responsif serta nyaman digunakan.</p>
+          <a class="service-link" href="#contact" data-service="Website Development">Explore Service ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-image">
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=85" alt="Branding and graphic design">
+          <span class="service-icon">✧</span>
+        </div>
+        <div class="service-content">
+          <h3>Branding & Design</h3>
+          <p>Menciptakan identitas visual, desain promosi, dan tampilan brand yang konsisten, menarik, serta mudah dikenali.</p>
+          <a class="service-link" href="#contact" data-service="Branding & Design">Explore Service ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section about-section" id="about">
+  <div class="container about-grid">
+    <div class="about-visual">
+      <img class="about-main-img" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Creative team collaborating">
+      <img class="about-small-img" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=600&q=85" alt="Team planning">
+      <div class="about-stamp">Dream<br>Big<br>Bloom ✿</div>
+    </div>
+
+    <div class="about-copy">
+      <span class="eyebrow">The Pinkova Story</span>
+      <h2>We Turn Ideas Into <span class="highlight">Digital Impact.</span></h2>
+      <p>
+        Pinkova Agency hadir sebagai partner kreatif untuk bisnis yang ingin
+        tumbuh di dunia digital. Kami percaya bahwa strategi yang tepat,
+        desain yang kuat, dan pengalaman pelanggan yang baik dapat membuat
+        sebuah brand memiliki karakter yang berbeda.
+      </p>
+
+      <div class="about-points">
+        <div class="about-point">
+          <span class="check-icon">✓</span>
+          <div><strong>Creative Strategy</strong><small>Strategi sesuai tujuan bisnis</small></div>
+        </div>
+        <div class="about-point">
+          <span class="check-icon">✓</span>
+          <div><strong>Customer Focus</strong><small>Pengalaman pelanggan diutamakan</small></div>
+        </div>
+        <div class="about-point">
+          <span class="check-icon">✓</span>
+          <div><strong>Visual Identity</strong><small>Identitas brand yang konsisten</small></div>
+        </div>
+        <div class="about-point">
+          <span class="check-icon">✓</span>
+          <div><strong>Digital Growth</strong><small>Berorientasi pada perkembangan</small></div>
+        </div>
+      </div>
+
+      <a href="#contact" class="btn btn-primary">Meet Your Digital Partner ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Our Workflow</span>
+      <h2>From First Idea to <span>Big Impact.</span></h2>
+      <p>Proses kerja yang jelas agar setiap project berjalan terarah dan pelanggan tahu apa yang sedang dikerjakan.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="process-number">01</div>
+        <h3>Discover</h3>
+        <p>Kami memahami kebutuhan, karakter bisnis, target audiens, dan tujuan project.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-number">02</div>
+        <h3>Strategize</h3>
+        <p>Menyusun strategi, konsep kreatif, timeline, dan solusi digital yang sesuai.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-number">03</div>
+        <h3>Create</h3>
+        <p>Proses pengerjaan desain, konten, website, atau kampanye digital.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-number">04</div>
+        <h3>Launch & Grow</h3>
+        <p>Melakukan finalisasi, penyerahan project, dan evaluasi hasil pekerjaan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section portfolio-section" id="portfolio">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Creative Showcase</span>
+      <h2>Ideas That <span style="color:var(--gold)">Come to Life.</span></h2>
+      <p>Contoh konsep visual dan kategori project yang dapat dikembangkan bersama Pinkova Agency.</p>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?auto=format&fit=crop&w=900&q=85" alt="Beauty brand campaign concept">
+        <div class="portfolio-overlay">
+          <small>BRANDING & CAMPAIGN</small>
+          <h3>Beauty in Bloom</h3>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85" alt="Cafe branding concept">
+        <div class="portfolio-overlay">
+          <small>SOCIAL MEDIA</small>
+          <h3>Daily Coffee</h3>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=700&q=85" alt="Ecommerce website concept">
+        <div class="portfolio-overlay">
+          <small>WEBSITE DESIGN</small>
+          <h3>Shop Experience</h3>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=85" alt="Product advertising concept">
+        <div class="portfolio-overlay">
+          <small>DIGITAL ADVERTISING</small>
+          <h3>Product Spotlight</h3>
+        </div>
+      </div>
+      <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=85" alt="Fashion campaign concept">
+        <div class="portfolio-overlay">
+          <small>CONTENT CREATION</small>
+          <h3>Style Stories</h3>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:18px;text-align:center;color:#d9b9ca;font-size:10px;">Portfolio di atas merupakan contoh konsep visual untuk demonstrasi website.</p>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Our Packages</span>
+      <h2>Choose Your <span>Bloom Package.</span></h2>
+      <p>Pilih paket yang sesuai dengan kebutuhan bisnis. Setiap paket memiliki layanan dan fokus pengerjaan yang berbeda.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <article class="price-card">
+        <span class="plan-tag">STARTER PACKAGE</span>
+        <h3>Basic Bloom</h3>
+        <p>Untuk bisnis yang ingin mulai membangun kehadiran digital.</p>
+        <div class="price">Rp499.000 <small>/ paket</small></div>
+        <ul class="price-list">
+          <li>5 desain konten media sosial</li>
+          <li>Kalender konten sederhana</li>
+          <li>Optimasi profil media sosial</li>
+          <li>Riset hashtag dan keyword dasar</li>
+          <li>1 kali revisi desain</li>
+          <li>Konsultasi awal project</li>
+        </ul>
+        <button class="btn btn-outline choose-package" data-package="Basic Bloom" data-price="499000">Choose This Package ↗</button>
+      </article>
+
+      <article class="price-card featured">
+        <span class="popular-label">✦ MOST POPULAR</span>
+        <span class="plan-tag">GROWTH PACKAGE</span>
+        <h3>Growth Glow</h3>
+        <p>Untuk bisnis yang ingin berkembang dengan strategi digital lebih lengkap.</p>
+        <div class="price">Rp999.000 <small>/ paket</small></div>
+        <ul class="price-list">
+          <li>10 desain konten media sosial</li>
+          <li>Strategi dan kalender konten</li>
+          <li>Riset keyword dan hashtag</li>
+          <li>Optimasi SEO dasar</li>
+          <li>Copywriting konten</li>
+          <li>2 kali revisi desain</li>
+          <li>Laporan hasil pengerjaan</li>
+        </ul>
+        <button class="btn btn-gold choose-package" data-package="Growth Glow" data-price="999000">Choose This Package ↗</button>
+      </article>
+
+      <article class="price-card">
+        <span class="plan-tag">PREMIUM PACKAGE</span>
+        <h3>Premium Radiance</h3>
+        <p>Untuk brand yang membutuhkan solusi digital dan visual lebih menyeluruh.</p>
+        <div class="price">Rp1.999.000 <small>/ paket</small></div>
+        <ul class="price-list">
+          <li>15 desain konten media sosial</li>
+          <li>Landing page bisnis sederhana</li>
+          <li>Strategi SEO dasar</li>
+          <li>Riset keyword dan kompetitor</li>
+          <li>Copywriting dan CTA</li>
+          <li>3 kali revisi desain</li>
+          <li>Laporan dan evaluasi project</li>
+        </ul>
+        <button class="btn btn-outline choose-package" data-package="Premium Radiance" data-price="1999000">Choose This Package ↗</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Kind Words</span>
+      <h2>A Little Love, <span>A Lot of Meaning.</span></h2>
+    </div>
+
+    <div class="testimonial-wrap">
+      <div class="stars">★★★★★</div>
+      <blockquote>“A beautiful brand deserves a thoughtful strategy. Every detail matters, from the first impression to the final experience.”</blockquote>
+      <p>— Pinkova Agency Brand Philosophy</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">Frequently Asked Questions</span>
+      <h2>Curious About <span>Pinkova?</span></h2>
+      <p>Temukan jawaban dari beberapa pertanyaan yang sering ditanyakan sebelum memulai project.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">Layanan apa saja yang tersedia? <span class="faq-plus">+</span></button>
+        <div class="faq-answer">Pinkova menyediakan layanan social media marketing, content marketing, SEO optimization, digital advertising, website development, serta branding dan desain.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Bagaimana cara memulai project? <span class="faq-plus">+</span></button>
+        <div class="faq-answer">Pilih layanan atau paket yang dibutuhkan, isi formulir pemesanan, lalu tim dapat menghubungi Anda untuk membahas kebutuhan project lebih lanjut.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Apakah website bisa dibuka melalui HP? <span class="faq-plus">+</span></button>
+        <div class="faq-answer">Ya. Website Pinkova dirancang responsif agar tampilan dan navigasinya menyesuaikan ukuran layar laptop, tablet, maupun smartphone.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Apakah saya bisa meminta layanan di luar paket? <span class="faq-plus">+</span></button>
+        <div class="faq-answer">Bisa. Anda dapat menghubungi Pinkova melalui formulir konsultasi dan menjelaskan kebutuhan layanan yang diinginkan.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-copy">
+      <span class="eyebrow">Let's Create Something</span>
+      <h2>Your Next Big Idea Starts <span class="highlight">Here.</span></h2>
+      <p>
+        Punya ide untuk mengembangkan bisnis? Ceritakan kebutuhanmu.
+        Mari buat strategi digital yang tepat dan pengalaman pelanggan
+        yang lebih menyenangkan.
+      </p>
+
+      <div class="contact-detail">
+        <span>✉</span>
+        <div><strong>Email</strong><small>hello@pinkovaagency.com</small></div>
+      </div>
+      <div class="contact-detail">
+        <span>♡</span>
+        <div><strong>Our Focus</strong><small>Creative Digital Solutions</small></div>
+      </div>
+      <div class="contact-detail">
+        <span>✦</span>
+        <div><strong>Working Hours</strong><small>Monday – Saturday</small></div>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="contactName">Nama Lengkap</label>
+          <input id="contactName" name="name" type="text" placeholder="Nama kamu" required>
+        </div>
+        <div class="form-field">
+          <label for="contactEmail">Email</label>
+          <input id="contactEmail" name="email" type="email" placeholder="nama@email.com" required>
+        </div>
+        <div class="form-field">
+          <label for="contactWhatsapp">Nomor WhatsApp</label>
+          <input id="contactWhatsapp" name="whatsapp" type="tel" placeholder="08xxxxxxxxxx" required>
+        </div>
+        <div class="form-field">
+          <label for="contactService">Layanan</label>
+          <select id="contactService" name="service" required>
+            <option value="">Pilih layanan</option>
+            <option>Social Media Marketing</option>
+            <option>Content Marketing</option>
+            <option>SEO Optimization</option>
+            <option>Digital Advertising</option>
+            <option>Website Development</option>
+            <option>Branding & Design</option>
+          </select>
+        </div>
+        <div class="form-field full">
+          <label for="contactMessage">Ceritakan kebutuhan bisnis kamu</label>
+          <textarea id="contactMessage" name="message" placeholder="Saya ingin mengembangkan bisnis melalui..." required></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Your Project Brief ↗</button>
+      <p id="contactFormStatus" role="status" aria-live="polite" style="margin-top:12px;color:#927b89;font-size:12px;line-height:1.7;">Pesan akan dikirim langsung ke tim Pinkova Agency melalui email.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="logo-mark">✿</span> Pinkova.</a>
+        <p>Your vision, our digital strategy. Helping brands become seen, loved, and remembered through creative digital experiences.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#about">About Pinkova</a>
+        <a href="#services">Our Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Our Packages</a>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <a href="#services">Social Media Marketing</a>
+        <a href="#services">SEO Optimization</a>
+        <a href="#services">Website Development</a>
+        <a href="#services">Branding & Design</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <a href="#contact">Contact Us</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Start a Project</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Pinkova Agency. All rights reserved.</span>
+      <span>Made with ♡ and a little sparkle.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="floating-contact" id="floatingContact" aria-label="Hubungi Pinkova">✉</button>
+
+<!-- CHECKOUT -->
+<div class="modal" id="checkoutModal">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal" aria-label="Tutup">×</button>
+
+    <div id="checkoutContent">
+      <h2>Let's Make It Bloom! ✿</h2>
+      <p class="modal-intro">Lengkapi data pemesanan dan pilih metode pembayaran yang tersedia.</p>
+
+      <form id="checkoutForm">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="buyerName">Nama Lengkap</label>
+            <input id="buyerName" required placeholder="Nama kamu">
+          </div>
+          <div class="form-field">
+            <label for="buyerEmail">Email</label>
+            <input id="buyerEmail" type="email" required placeholder="email@contoh.com">
+          </div>
+          <div class="form-field">
+            <label for="buyerPhone">Nomor WhatsApp</label>
+            <input id="buyerPhone" type="tel" required placeholder="08xxxxxxxxxx">
+          </div>
+          <div class="form-field">
+            <label for="buyerBusiness">Nama Bisnis</label>
+            <input id="buyerBusiness" required placeholder="Nama brand">
+          </div>
+        </div>
+
+        <div class="checkout-total">
+          <span id="selectedPackageName">Paket pilihan</span>
+          <strong id="selectedPackagePrice">Rp0</strong>
+        </div>
+
+        <p class="payment-title">Pilih Metode Pembayaran</p>
+        <div class="payment-grid" id="paymentGrid">
+          <button type="button" class="payment-option" data-payment="BCA"><span>🏦</span>BCA</button>
+          <button type="button" class="payment-option" data-payment="Mandiri"><span>🏦</span>Mandiri</button>
+          <button type="button" class="payment-option" data-payment="BNI"><span>🏦</span>BNI</button>
+          <button type="button" class="payment-option" data-payment="BRI"><span>🏦</span>BRI</button>
+          <button type="button" class="payment-option" data-payment="GoPay"><span>📱</span>GoPay</button>
+          <button type="button" class="payment-option" data-payment="DANA"><span>📱</span>DANA</button>
+          <button type="button" class="payment-option" data-payment="OVO"><span>📱</span>OVO</button>
+          <button type="button" class="payment-option" data-payment="ShopeePay"><span>📱</span>ShopeePay</button>
+          <button type="button" class="payment-option" data-payment="QRIS"><span>▦</span>QRIS</button>
+        </div>
+
+        <div class="qris-demo" id="qrisDemo">
+          <strong>Pinkova QR Preview</strong>
+          <div class="qr-pattern"></div>
+          <small>QRIS DEMO — bukan kode pembayaran valid. Tidak dapat digunakan untuk transfer uang.</small>
+        </div>
+
+        <div class="demo-warning">
+          <strong>Informasi pembayaran:</strong> Checkout ini adalah simulasi tampilan untuk demonstrasi website. Pembayaran bank, e-wallet, dan QRIS belum terhubung ke sistem transaksi sungguhan.
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%">Kirim Pesanan ↗</button>
+      </form>
+    </div>
+
+    <div class="success-panel" id="successPanel">
+      <div class="success-icon">✓</div>
+      <h3>Thank You!</h3>
+      <p id="successMessage">Pesanan demo kamu berhasil dibuat.</p>
+      <div class="order-code" id="orderCode">PKV-000000</div>
+      <p>Kode ini adalah referensi pesanan. Email konfirmasi dikirim setelah server berhasil memproses pesanan. Pembayaran masih berupa pilihan metode dan belum memproses transaksi sungguhan.</p>
+      <button class="btn btn-primary" id="finishOrder">Back to Website</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =========================================
+   PINKOVA AGENCY — JAVASCRIPT
+   Materi Modul 10:
+   function, expression, arrow, IIFE,
+   let, const, scope, closure, filter,
+   dan event handling.
+========================================= */
+
+(function () {
+  "use strict";
+
+  // CONST: data utama yang tidak perlu diganti.
+  const packageData = {
+    "Basic Bloom": 499000,
+    "Growth Glow": 999000,
+    "Premium Radiance": 1999000
+  };
+
+  const currency = new Intl.NumberFormat("id-ID", {
+    style: "currency",
+    currency: "IDR",
+    maximumFractionDigits: 0
+  });
+
+  // LET: nilai ini dapat berubah ketika pengguna memilih paket.
+  let currentPackage = "Basic Bloom";
+  let currentPrice = packageData[currentPackage];
+  let selectedPayment = "";
+
+  const modal = document.getElementById("checkoutModal");
+  const navLinks = document.getElementById("navLinks");
+  const qrisDemo = document.getElementById("qrisDemo");
+
+  // FUNCTION DECLARATION: format angka menjadi rupiah.
+  function formatRupiah(amount) {
+    return currency.format(amount);
+  }
+
+  // FUNCTION DECLARATION: membuka checkout.
+  function openCheckout(packageName, price) {
+    currentPackage = packageName;
+    currentPrice = Number(price);
+
+    document.getElementById("selectedPackageName").textContent = currentPackage;
+    document.getElementById("selectedPackagePrice").textContent = formatRupiah(currentPrice);
+
+    document.getElementById("checkoutContent").style.display = "block";
+    document.getElementById("successPanel").classList.remove("show");
+
+    selectedPayment = "";
+    document.querySelectorAll(".payment-option").forEach(function (button) {
+      button.classList.remove("selected");
+    });
+
+    qrisDemo.classList.remove("show");
+    modal.classList.add("show");
+    document.body.style.overflow = "hidden";
+  }
+
+  // FUNCTION EXPRESSION: membuat nomor pesanan demo.
+  const createOrderCode = function () {
+    const randomNumber = Math.floor(100000 + Math.random() * 900000);
+    return "PKV-" + randomNumber;
+  };
+
+  // CLOSURE: menyimpan status pilihan pembayaran di dalam fungsi.
+  function createPaymentSelector() {
+    let paymentChoice = "";
+
+    return function (newChoice) {
+      if (newChoice) {
+        paymentChoice = newChoice;
+      }
+      return paymentChoice;
+    };
+  }
+
+  const paymentSelector = createPaymentSelector();
+
+  // ARROW FUNCTION: menutup modal.
+  const closeCheckout = () => {
+    modal.classList.remove("show");
+    document.body.style.overflow = "";
+  };
+
+  // Mobile navigation.
+  document.getElementById("menuToggle").addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+  });
+
+  // Tutup menu setelah link diklik.
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => navLinks.classList.remove("open"));
+  });
+
+  // Pilihan paket.
+  document.querySelectorAll(".choose-package").forEach((button) => {
+    button.addEventListener("click", () => {
+      openCheckout(button.dataset.package, button.dataset.price);
+    });
+  });
+
+  // Pilihan metode pembayaran.
+  document.querySelectorAll(".payment-option").forEach((button) => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll(".payment-option").forEach((item) => {
+        item.classList.remove("selected");
+      });
+
+      button.classList.add("selected");
+      selectedPayment = button.dataset.payment;
+      paymentSelector(selectedPayment);
+
+      qrisDemo.classList.toggle("show", selectedPayment === "QRIS");
+    });
+  });
+
+  // Proses checkout: kirim data pesanan ke backend dan email.
+  document.getElementById("checkoutForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    if (!selectedPayment) {
+      alert("Silakan pilih metode pembayaran terlebih dahulu.");
+      return;
+    }
+
+    const buyerName = document.getElementById("buyerName").value.trim();
+    const buyerEmail = document.getElementById("buyerEmail").value.trim();
+    const buyerPhone = document.getElementById("buyerPhone").value.trim();
+    const buyerBusiness = document.getElementById("buyerBusiness").value.trim();
+
+    const submitButton = event.currentTarget.querySelector('button[type="submit"]');
+    const originalButtonText = submitButton.textContent;
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Mengirim pesanan...";
+
+    try {
+      const response = await fetch("http://localhost:3000/api/orders", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          name: buyerName,
+          email: buyerEmail,
+          phone: buyerPhone,
+          businessName: buyerBusiness,
+          service: "Digital Marketing",
+          packageName: currentPackage,
+          price: formatRupiah(currentPrice),
+          payment: paymentSelector()
+        })
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Pesanan gagal dikirim.");
+      }
+
+      document.getElementById("successMessage").textContent =
+        "Terima kasih, " + buyerName +
+        "! Pesanan paket " + currentPackage +
+        " berhasil diterima. Konfirmasi pesanan telah dikirim melalui email.";
+
+      document.getElementById("orderCode").textContent =
+        result.orderCode || "PKV-TERKIRIM";
+
+      document.getElementById("checkoutContent").style.display = "none";
+      document.getElementById("successPanel").classList.add("show");
+
+    } catch (error) {
+      console.error("Checkout error:", error);
+      alert(
+        "Pesanan belum berhasil dikirim. " +
+        (error.message || "Periksa koneksi server Pinkova lalu coba lagi.")
+      );
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = originalButtonText;
+    }
+  });
+
+  // Tombol tutup modal.
+  document.getElementById("closeModal").addEventListener("click", closeCheckout);
+  document.getElementById("finishOrder").addEventListener("click", closeCheckout);
+
+  modal.addEventListener("click", (event) => {
+    if (event.target === modal) closeCheckout();
+  });
+
+  // FAQ accordion.
+  document.querySelectorAll(".faq-question").forEach((button) => {
+    button.addEventListener("click", () => {
+      const parent = button.closest(".faq-item");
+      parent.classList.toggle("active");
+    });
+  });
+
+  // Isi otomatis pilihan layanan dari kartu layanan.
+  document.querySelectorAll("[data-service]").forEach((link) => {
+    link.addEventListener("click", () => {
+      const serviceSelect = document.getElementById("contactService");
+      serviceSelect.value = link.dataset.service;
+    });
+  });
+
+  // Form kontak: mengirim pesan ke backend dan email Pinkova.
+  document.getElementById("contactForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const form = event.currentTarget;
+    const submitButton = form.querySelector('button[type="submit"]');
+    const status = document.getElementById("contactFormStatus");
+    const originalButtonText = submitButton.textContent;
+
+    const contactData = {
+      name: document.getElementById("contactName").value.trim(),
+      email: document.getElementById("contactEmail").value.trim(),
+      whatsapp: document.getElementById("contactWhatsapp").value.trim(),
+      service: document.getElementById("contactService").value,
+      message: document.getElementById("contactMessage").value.trim()
+    };
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Mengirim pesan...";
+    status.textContent = "Sedang mengirim pesan kamu ke Pinkova Agency...";
+
+    try {
+      const response = await fetch("http://localhost:3000/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(contactData)
+      });
+
+      const result = await response.json();
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Pesan belum berhasil dikirim.");
+      }
+
+      status.textContent = "Terima kasih, " + contactData.name + "! Pesan berhasil dikirim. Tim Pinkova akan menghubungi kamu melalui email atau WhatsApp.";
+      alert("Pesan berhasil dikirim ke Pinkova Agency. Terima kasih, " + contactData.name + "!");
+      form.reset();
+    } catch (error) {
+      console.error("Contact form error:", error);
+      status.textContent = error.message || "Pesan gagal dikirim. Pastikan server Pinkova sedang berjalan, lalu coba lagi.";
+      alert("Pesan belum berhasil dikirim. Periksa apakah server Pinkova berjalan di localhost:3000.");
+    } finally {
+      submitButton.disabled = false;
+      submitButton.textContent = originalButtonText;
+    }
+  });
+
+  // Tombol kontak mengarahkan pengunjung ke formulir.
+  document.getElementById("floatingContact").addEventListener("click", () => {
+    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+  });
+
+  // Higher-order function: filter layanan berdasarkan kata kunci.
+  const serviceNames = [
+    "Social Media Marketing",
+    "Content Marketing",
+    "SEO Optimization",
+    "Digital Advertising",
+    "Website Development",
+    "Branding & Design"
+  ];
+
+  const digitalServices = serviceNames.filter((service) =>
+    service.toLowerCase().includes("marketing") ||
+    service.toLowerCase().includes("website")
+  );
+
+  // Menghindari variabel global yang tidak diperlukan.
+  console.log("Pinkova digital services:", digitalServices);
+
+  // Animasi kelopak bunga.
+  function createPetal() {
+    const petal = document.createElement("span");
+    petal.className = "petal";
+
+    // BLOCK SCOPE: variabel lokal untuk posisi dan durasi.
+    const leftPosition = Math.random() * 100;
+    const duration = 7 + Math.random() * 7;
+
+    petal.style.left = leftPosition + "vw";
+    petal.style.animationDuration = duration + "s";
+    petal.style.opacity = (0.25 + Math.random() * 0.5).toString();
+
+    document.body.appendChild(petal);
+
+    // Hapus elemen setelah animasi agar tidak menumpuk.
+    window.setTimeout(() => {
+      petal.remove();
+    }, duration * 1000);
+  }
+
+  // Batasi jumlah kelopak agar animasi tidak terlalu berat.
+  let petalCounter = 0;
+  const petalInterval = window.setInterval(() => {
+    createPetal();
+    petalCounter++;
+
+    if (petalCounter >= 18) {
+      window.clearInterval(petalInterval);
+    }
+  }, 850);
+
+  // Inisialisasi tampilan.
+  console.log("Pinkova Agency website is ready.");
+})();
+</script>
+
+</body>
+</html>
